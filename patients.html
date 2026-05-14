@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Omnicell Patient Analytics</title>
+    <link rel="stylesheet" href="vendors/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="vendors/base/vendor.bundle.base.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/omnicell-dashboard.css">
+    <link rel="shortcut icon" href="images/favicon.png" />
+  </head>
+  <body>
+    <div class="container-scroller">
+      <div class="horizontal-menu">
+        <nav class="navbar top-navbar col-lg-12 col-12 p-0">
+          <div class="container-fluid">
+            <div class="navbar-menu-wrapper d-flex align-items-center justify-content-between">
+              <ul class="navbar-nav navbar-nav-left">
+                <li class="nav-item d-lg-flex d-none">
+                  <a href="index.html" class="nav-link"><i class="mdi mdi-home-outline"></i></a>
+                </li>
+              </ul>
+              <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+                <a class="navbar-brand brand-logo" href="index.html"><img src="images/logo.svg" alt="Omnicell logo"/></a>
+                <a class="navbar-brand brand-logo-mini" href="index.html"><img src="images/logo-mini.svg" alt="Omnicell logo"/></a>
+              </div>
+              <ul class="navbar-nav navbar-nav-right">
+                <li class="nav-item d-lg-flex d-none"><a class="btn btn-inverse-primary btn-sm" href="reports.html">Reports</a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+        <nav class="bottom-navbar">
+          <div class="container">
+            <ul class="nav page-navigation">
+              <li class="nav-item"><a class="nav-link" href="index.html"><i class="mdi mdi-file-document-box menu-icon"></i><span class="menu-title">Med Orders</span></a></li>
+              <li class="nav-item active"><a class="nav-link" href="patients.html"><i class="mdi mdi-account-multiple menu-icon"></i><span class="menu-title">Patients</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="administration.html"><i class="mdi mdi-clipboard-check-outline menu-icon"></i><span class="menu-title">Administration</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="alerts.html"><i class="mdi mdi-alert-circle-outline menu-icon"></i><span class="menu-title">Alerts</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="nurses.html"><i class="mdi mdi-account-heart menu-icon"></i><span class="menu-title">Nurses</span></a></li>
+              <li class="nav-item"><a class="nav-link" href="reports.html"><i class="mdi mdi-file-chart-outline menu-icon"></i><span class="menu-title">Reports</span></a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="container-fluid page-body-wrapper">
+        <div class="main-panel">
+          <div class="content-wrapper omni-page">
+            <div class="enterprise-hero">
+              <div class="row align-items-center">
+                <div class="col-lg-8">
+                  <div class="page-kicker mb-2">Patient analytics</div>
+                  <h3 class="font-weight-bold mb-2">Patient Risk and Medication Demand</h3>
+                  <h6 class="font-weight-normal mb-0">Cohort-level view of acuity, medication burden, transfer movement, and risk concentration by care unit.</h6>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+                  <button class="btn btn-outline-inverse-info btn-icon-text me-2">Export <i class="mdi mdi-file-export btn-icon-append"></i></button>
+                  <button class="btn btn-primary btn-icon-text">Round List <i class="mdi mdi-format-list-checks btn-icon-append"></i></button>
+                </div>
+              </div>
+              <div class="ops-status-strip">
+                <div class="ops-chip" title="Patient census: 48 active monitored patients across four units."><span>Census</span><strong>48 monitored</strong></div>
+                <div class="ops-chip" title="Risk concentration: ICU and Oncology account for 11 of 12 high-acuity patients."><span>Risk concentration</span><strong>ICU + Oncology</strong></div>
+                <div class="ops-chip" title="Medication burden: ICU average is 4.8 active medication orders per patient."><span>Highest burden</span><strong>ICU 4.8 meds</strong></div>
+                <div class="ops-chip" title="Transfer quality: 5 of 6 transfers retained their medication schedules."><span>Transfer quality</span><strong>83% retained</strong></div>
+                <div class="ops-chip" title="Recommended action: round high-acuity patients before the next medication pass."><span>Next action</span><strong>Round high acuity</strong></div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-12 grid-margin stretch-card">
+                <div class="card chart-card-pro">
+                  <div class="card-body">
+                    <div class="chart-header">
+                      <div>
+                        <h4 class="card-title">Patient Risk and Medication Burden Trend</h4>
+                        <p class="chart-subtitle">High-risk patient count compared with active medication demand across the week.</p>
+                      </div>
+                      <span class="status-pill status-due">17 high-risk today</span>
+                    </div>
+                    <div class="chart-canvas-wrap compact">
+                      <canvas id="patientRiskProChart" aria-label="Patient risk and medication burden line chart"></canvas>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-xl col-md-3 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Active patients in monitored units: ICU 16, Oncology 11, Cardiology 9, Med-Surg 12.">
+                  <div class="card-body"><span class="metric-icon mb-3"><i class="mdi mdi-account-multiple"></i></span><h2 class="font-weight-bold">48</h2><p class="text-muted mb-0">Active patients</p><span class="metric-trend up">+6 vs prior shift</span></div>
+                </div>
+              </div>
+              <div class="col-xl col-md-3 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="High acuity patients with more than 4 active medication orders or one critical alert.">
+                  <div class="card-body"><span class="metric-icon mb-3"><i class="mdi mdi-heart-pulse"></i></span><h2 class="font-weight-bold">12</h2><p class="text-muted mb-0">High acuity</p><span class="metric-trend risk">+4 this week</span></div>
+                </div>
+              </div>
+              <div class="col-xl col-md-3 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Transfers in the last 12 hours. Medication schedules were retained for 5 of 6 transfers.">
+                  <div class="card-body"><span class="metric-icon mb-3"><i class="mdi mdi-swap-horizontal"></i></span><h2 class="font-weight-bold">6</h2><p class="text-muted mb-0">Transfers today</p><span class="metric-trend warn">83% retained</span></div>
+                </div>
+              </div>
+              <div class="col-xl col-md-3 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Average active med orders per patient. ICU average is 4.8, hospital average is 3.4.">
+                  <div class="card-body"><span class="metric-icon mb-3"><i class="mdi mdi-pill"></i></span><h2 class="font-weight-bold">3.4</h2><p class="text-muted mb-0">Meds / patient</p><span class="metric-trend up">ICU avg 4.8</span></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-lg-7 grid-margin stretch-card">
+                <div class="card insight-card">
+                  <div class="card-body">
+                    <h4 class="card-title">Patient Risk Trend</h4>
+                    <svg class="line-chart" viewBox="0 0 640 230" role="img" aria-label="Patient risk trend line chart">
+                      <line class="grid-line" x1="45" y1="50" x2="605" y2="50"></line><line class="grid-line" x1="45" y1="100" x2="605" y2="100"></line><line class="grid-line" x1="45" y1="150" x2="605" y2="150"></line>
+                      <line class="axis" x1="45" y1="190" x2="605" y2="190"></line><line class="axis" x1="45" y1="30" x2="45" y2="190"></line>
+                      <path class="main-line" d="M55 154 L135 142 L215 132 L295 105 L375 116 L455 78 L535 86 L600 64"><title>High-risk patients rose from 8 to 17. Most growth came from ICU and Oncology transfers.</title></path>
+                      <circle cx="55" cy="154" r="5"><title>Mon: 8 high-risk patients</title></circle><circle cx="135" cy="142" r="5"><title>Tue: 9 high-risk patients</title></circle><circle cx="215" cy="132" r="5"><title>Wed: 10 high-risk patients</title></circle><circle cx="295" cy="105" r="5"><title>Thu: 13 high-risk patients</title></circle><circle cx="375" cy="116" r="5"><title>Fri: 12 high-risk patients</title></circle><circle cx="455" cy="78" r="5"><title>Sat: 16 high-risk patients</title></circle><circle cx="535" cy="86" r="5"><title>Sun: 15 high-risk patients</title></circle><circle cx="600" cy="64" r="5"><title>Today: 17 high-risk patients</title></circle>
+                      <text x="55" y="215" font-size="12" fill="#68798a">Mon</text><text x="292" y="215" font-size="12" fill="#68798a">Thu</text><text x="555" y="215" font-size="12" fill="#68798a">Today</text>
+                    </svg>
+                    <div class="chart-note mt-3">Insight: high-risk patients are increasing faster than medication staffing coverage during the morning pass.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-5 grid-margin stretch-card">
+                <div class="card insight-card">
+                  <div class="card-body">
+                    <h4 class="card-title">Patients by Unit</h4>
+                    <div class="mb-4"><div class="d-flex justify-content-between mb-2"><span>ICU</span><strong>16</strong></div><div class="bar-track"><div class="bar-fill" style="width:88%; background:var(--omni-green-dark);" title="ICU: 16 patients, 7 high acuity, 46 active medication orders."></div></div></div>
+                    <div class="mb-4"><div class="d-flex justify-content-between mb-2"><span>Oncology</span><strong>11</strong></div><div class="bar-track"><div class="bar-fill" style="width:62%; background:var(--omni-green);" title="Oncology: 11 patients, 4 high acuity, 39 active medication orders."></div></div></div>
+                    <div class="mb-4"><div class="d-flex justify-content-between mb-2"><span>Cardiology</span><strong>9</strong></div><div class="bar-track"><div class="bar-fill" style="width:50%; background:var(--omni-green-mid);" title="Cardiology: 9 patients, 1 high acuity, 26 active medication orders."></div></div></div>
+                    <div><div class="d-flex justify-content-between mb-2"><span>Med-Surg</span><strong>12</strong></div><div class="bar-track"><div class="bar-fill" style="width:67%; background:#fcd53b;" title="Med-Surg: 12 patients, 2 late medication alerts."></div></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-12 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <h4 class="card-title">Patient Cohort Details</h4>
+                    <div class="table-responsive">
+                      <table class="table table-hover">
+                        <thead><tr><th>Patient</th><th>Unit</th><th>Acuity</th><th>Active med orders</th><th>Latest alert</th><th>Insight</th></tr></thead>
+                        <tbody>
+                          <tr><td>Maria Gomez</td><td>ICU 204</td><td><span class="status-pill status-late">High</span></td><td>6</td><td>Transfer schedule retained</td><td>Monitor nephrotoxic med overlap.</td></tr>
+                          <tr><td>Elaine Chen</td><td>Oncology 312</td><td><span class="status-pill status-due">Medium</span></td><td>5</td><td>PCA verification due</td><td>Second nurse check needed.</td></tr>
+                          <tr><td>Robert Singh</td><td>Cardiology 118</td><td><span class="status-pill status-given">Stable</span></td><td>3</td><td>Next dose due soon</td><td>Good candidate for routine rounding.</td></tr>
+                          <tr><td>James Walker</td><td>Med-Surg 410</td><td><span class="status-pill status-late">High</span></td><td>4</td><td>Insulin late</td><td>Prioritize glucose protocol review.</td></tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <footer class="footer"><div class="footer-wrap"><div class="d-sm-flex justify-content-center justify-content-sm-between"><span class="text-muted text-center text-sm-left d-block d-sm-inline-block">Copyright &copy; <a href="index.html">Omnicell</a> 2021</span><span class="float-none float-sm-right d-block mt-1 mt-sm-0 text-center">Patient Analytics</span></div></div></footer>
+        </div>
+      </div>
+    </div>
+    <script src="vendors/base/vendor.bundle.base.js"></script>
+    <script src="vendors/chart.js/Chart.min.js"></script>
+    <script src="js/omnicell-analytics-charts.js"></script>
+    <script src="js/omnicell-tooltips.js"></script>
+  </body>
+</html>

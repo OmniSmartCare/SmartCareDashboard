@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Omnicell Dashboard</title>
+    <!-- base:css -->
+    <link rel="stylesheet" href="vendors/mdi/css/materialdesignicons.min.css">
+    <link rel="stylesheet" href="vendors/base/vendor.bundle.base.css">
+    <!-- endinject -->
+    <!-- plugin css for this page -->
+    <!-- End plugin css for this page -->
+    <!-- inject:css -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/omnicell-dashboard.css">
+    <!-- endinject -->
+    <link rel="shortcut icon" href="images/favicon.png" />
+  </head>
+  <body>
+    <div class="container-scroller">
+				<div class="row p-0 m-0 proBanner" id="proBanner">
+					<div class="col-md-12 p-0 m-0">
+						<div class="card-body card-body-padding d-flex align-items-center justify-content-between">
+							<div class="ps-lg-1">
+								<div class="d-flex align-items-center justify-content-between">
+									<p class="mb-0 font-weight-medium me-3 buy-now-text">Omnicell dashboard support, updates, and reporting tools are ready.</p>
+									<a href="index.html" class="btn me-2 buy-now-btn border-0">Omnicell</a>
+								</div>
+							</div>
+							<div class="d-flex align-items-center justify-content-between">
+								<a href="index.html"><i class="mdi mdi-home me-3 text-white"></i></a>
+								<button id="bannerClose" class="btn border-0 p-0">
+									<i class="mdi mdi-close text-white me-0"></i>
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+		<!-- partial:partials/_horizontal-navbar.html -->
+    <div class="horizontal-menu">
+      <nav class="navbar top-navbar col-lg-12 col-12 p-0">
+        <div class="container-fluid">
+          <div class="navbar-menu-wrapper d-flex align-items-center justify-content-between">
+            <ul class="navbar-nav navbar-nav-left">
+              <li class="nav-item ms-0 me-5 d-lg-flex d-none">
+                <a href="#" class="nav-link horizontal-nav-left-menu"><i class="mdi mdi-format-list-bulleted"></i></a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link count-indicator dropdown-toggle d-flex align-items-center justify-content-center" id="notificationDropdown" href="#" data-bs-toggle="dropdown">
+                  <i class="mdi mdi-bell mx-0"></i>
+                  <span class="count bg-success">2</span>
+                </a>
+                <div class="dropdown-menu dropdown-menu-right navbar-dropdown preview-list" aria-labelledby="notificationDropdown">
+                  <p class="mb-0 font-weight-normal float-left dropdown-header">Notifications</p>
+                  <a class="dropdown-item preview-item">
+                    <div class="preview-thumbnail">
+                        <div class="preview-icon bg-success">
+                          <i class="mdi mdi-information mx-0"></i>
+                        </div>
+                    </div>
+                    <div class="preview-item-content">
+                        <h6 class="preview-subject font-weight-normal">Application Error</h6>
+                        <p class="font-weight-light small-text mb-0 text-muted">
+                          Just now
+                        </p>
+                    </div>
+                  </a>
+                  <a class="dropdown-item preview-item">
+                    <div class="preview-thumbnail">
+                        <div class="preview-icon bg-warning">
+                          <i class="mdi mdi-settings mx-0"></i>
+                        </div>
+                    </div>
+                    <div class="preview-item-content">
+                        <h6 class="preview-subject font-weight-normal">Settings</h6>
+                        <p class="font-weight-light small-text mb-0 text-muted">
+                          Private message
+                        </p>
+                    </div>
+                  </a>
+                  <a class="dropdown-item preview-item">
+                    <div class="preview-thumbnail">
+                        <div class="preview-icon bg-info">
+                          <i class="mdi mdi-account-box mx-0"></i>
+                        </div>
+                    </div>
+                    <div class="preview-item-content">
+                        <h6 class="preview-subject font-weight-normal">New user registration</h6>
+                        <p class="font-weight-light small-text mb-0 text-muted">
+                          2 days ago
+                        </p>
+                    </div>
+                  </a>
+                </div>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link count-indicator dropdown-toggle d-flex justify-content-center align-items-center" id="messageDropdown" href="#" data-bs-toggle="dropdown">
+                  <i class="mdi mdi-email mx-0"></i>
+                  <span class="count bg-primary">4</span>
+                </a>
+                <div class="dropdown-menu dropdown-menu-right navbar-dropdown preview-list" aria-labelledby="messageDropdown">
+                  <p class="mb-0 font-weight-normal float-left dropdown-header">Messages</p>
+                  <a class="dropdown-item preview-item">
+                    <div class="preview-thumbnail">
+                        <img src="images/faces/face4.jpg" alt="image" class="profile-pic">
+                    </div>
+                    <div class="preview-item-content flex-grow">
+                        <h6 class="preview-subject ellipsis font-weight-normal">David Grey
+                        </h6>
+                        <p class="font-weight-light small-text text-muted mb-0">
+                          The meeting is cancelled
+                        </p>
+                    </div>
+                  </a>
+                  <a class="dropdown-item preview-item">
+                    <div class="preview-thumbnail">
+                        <img src="images/faces/face2.jpg" alt="image" class="profile-pic">
+                    </div>
+                    <div class="preview-item-content flex-grow">
+                        <h6 class="preview-subject ellipsis font-weight-normal">Tim Cook
+                        </h6>
+                        <p class="font-weight-light small-text text-muted mb-0">
+                          New product launch
+                        </p>
+                    </div>
+                  </a>
+                  <a class="dropdown-item preview-item">
+                    <div class="preview-thumbnail">
+                        <img src="images/faces/face3.jpg" alt="image" class="profile-pic">
+                    </div>
+                    <div class="preview-item-content flex-grow">
+                        <h6 class="preview-subject ellipsis font-weight-normal"> Johnson
+                        </h6>
+                        <p class="font-weight-light small-text text-muted mb-0">
+                          Upcoming board meeting
+                        </p>
+                    </div>
+                  </a>
+                </div>
+              </li>
+              <li class="nav-item dropdown">
+                <a href="#" class="nav-link count-indicator "><i class="mdi mdi-message-reply-text"></i></a>
+              </li>
+              <li class="nav-item nav-search d-none d-lg-block ms-3">
+                <div class="input-group">
+                    <div class="input-group-prepend">
+                      <span class="input-group-text" id="search">
+                        <i class="mdi mdi-magnify"></i>
+                      </span>
+                    </div>
+                    <input type="text" class="form-control" placeholder="search" aria-label="search" aria-describedby="search">
+                </div>
+              </li>	
+            </ul>
+            <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
+                <a class="navbar-brand brand-logo" href="index.html"><img src="images/logo.svg" alt="Omnicell logo"/></a>
+                <a class="navbar-brand brand-logo-mini" href="index.html"><img src="images/logo-mini.svg" alt="Omnicell logo"/></a>
+            </div>
+            <ul class="navbar-nav navbar-nav-right">
+                <li class="nav-item dropdown  d-lg-flex d-none">
+                  <button type="button" class="btn btn-inverse-primary btn-sm">Med Orders</button>
+                </li>
+                <li class="nav-item d-lg-flex d-none">
+                  <a class="btn btn-inverse-primary btn-sm" href="reports.html">Reports</a>
+                </li>
+                <li class="nav-item dropdown d-lg-flex d-none">
+                  <button type="button" class="btn btn-inverse-primary btn-sm">Settings</button>
+                </li>
+                <li class="nav-item nav-profile dropdown">
+                  <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown" id="profileDropdown">
+                    <span class="nav-profile-name">Nurse Lead</span>
+                    <span class="online-status"></span>
+                    <img src="images/faces/face28.png" alt="profile"/>
+                  </a>
+                  <div class="dropdown-menu dropdown-menu-right navbar-dropdown" aria-labelledby="profileDropdown">
+                      <a class="dropdown-item">
+                        <i class="mdi mdi-settings text-primary"></i>
+                        Settings
+                      </a>
+                      <a class="dropdown-item">
+                        <i class="mdi mdi-logout text-primary"></i>
+                        Logout
+                      </a>
+                  </div>
+                </li>
+            </ul>
+            <button class="navbar-toggler navbar-toggler-right d-lg-none align-self-center" type="button" data-toggle="horizontal-menu-toggle">
+              <span class="mdi mdi-menu"></span>
+            </button>
+          </div>
+        </div>
+      </nav>
+      <nav class="bottom-navbar">
+        <div class="container">
+            <ul class="nav page-navigation">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html">
+                  <i class="mdi mdi-file-document-box menu-icon"></i>
+                  <span class="menu-title">Med Orders</span>
+                </a>
+              </li>
+              <li class="nav-item">
+                  <a href="patients.html" class="nav-link">
+                    <i class="mdi mdi-account-multiple menu-icon"></i>
+                    <span class="menu-title">Patients</span>
+                  </a>
+              </li>
+              <li class="nav-item">
+                  <a href="administration.html" class="nav-link">
+                    <i class="mdi mdi-clipboard-check-outline menu-icon"></i>
+                    <span class="menu-title">Administration</span>
+                  </a>
+              </li>
+              <li class="nav-item">
+                  <a href="alerts.html" class="nav-link">
+                    <i class="mdi mdi-alert-circle-outline menu-icon"></i>
+                    <span class="menu-title">Alerts</span>
+                  </a>
+              </li>
+              <li class="nav-item">
+                  <a href="nurses.html" class="nav-link">
+                    <i class="mdi mdi-account-heart menu-icon"></i>
+                    <span class="menu-title">Nurses</span>
+                  </a>
+              </li>
+              <li class="nav-item">
+                  <a href="reports.html" class="nav-link">
+                    <i class="mdi mdi-file-chart-outline menu-icon"></i>
+                    <span class="menu-title">Reports</span>
+                  </a>
+              </li>
+              <li class="nav-item">
+                  <a href="#" class="nav-link">
+                    <i class="mdi mdi-codepen menu-icon"></i>
+                    <span class="menu-title">Sample Pages</span>
+                    <i class="menu-arrow"></i>
+                  </a>
+                  <div class="submenu">
+                      <ul class="submenu-item">
+                          <li class="nav-item"><a class="nav-link" href="pages/samples/login.html">Login</a></li>
+                          <li class="nav-item"><a class="nav-link" href="pages/samples/login-2.html">Login 2</a></li>
+                          <li class="nav-item"><a class="nav-link" href="pages/samples/register.html">Register</a></li>
+                          <li class="nav-item"><a class="nav-link" href="pages/samples/register-2.html">Register 2</a></li>
+                          <li class="nav-item"><a class="nav-link" href="pages/samples/lock-screen.html">Lockscreen</a></li>
+                      </ul>
+                  </div>
+              </li>
+              <li class="nav-item">
+                  <a href="docs/documentation.html" class="nav-link">
+                    <i class="mdi mdi-file-document-box-outline menu-icon"></i>
+                    <span class="menu-title">Documentation</span></a>
+              </li>
+            </ul>
+        </div>
+      </nav>
+    </div>
+    <!-- partial -->
+		<div class="container-fluid page-body-wrapper">
+			<div class="main-panel">
+				<div class="content-wrapper">
+          <style>
+            :root {
+              --omni-green: #0ddbb9;
+              --omni-green-dark: #087966;
+              --omni-green-mid: #0aa88e;
+              --omni-green-soft: rgba(13, 219, 185, 0.14);
+            }
+
+            .btn-primary,
+            .btn-inverse-primary {
+              background-color: var(--omni-green) !important;
+              border-color: var(--omni-green) !important;
+              color: #001737 !important;
+            }
+
+            .btn-primary:hover,
+            .btn-primary:focus,
+            .btn-inverse-primary:hover,
+            .btn-inverse-primary:focus {
+              background-color: var(--omni-green-dark) !important;
+              border-color: var(--omni-green-dark) !important;
+              color: #ffffff !important;
+            }
+
+            .btn-outline-inverse-info {
+              background-color: #ffffff !important;
+              border-color: var(--omni-green) !important;
+              color: var(--omni-green-dark) !important;
+            }
+
+            .btn-outline-inverse-info:hover,
+            .btn-outline-inverse-info:focus {
+              background-color: var(--omni-green) !important;
+              border-color: var(--omni-green) !important;
+              color: #001737 !important;
+            }
+
+            .bg-primary {
+              background-color: var(--omni-green) !important;
+            }
+
+            .text-primary,
+            a.text-primary,
+            .horizontal-menu .bottom-navbar .page-navigation > .nav-item.active > .nav-link .menu-title,
+            .horizontal-menu .bottom-navbar .page-navigation > .nav-item.active > .nav-link i,
+            .horizontal-menu .bottom-navbar .page-navigation > .nav-item.active > .nav-link .menu-arrow,
+            .horizontal-menu .bottom-navbar .page-navigation > .nav-item:hover > .nav-link i,
+            .horizontal-menu .bottom-navbar .page-navigation > .nav-item:hover > .nav-link .menu-title {
+              color: var(--omni-green-dark) !important;
+            }
+
+            .horizontal-menu .bottom-navbar .page-navigation > .nav-item.active > .nav-link:after {
+              background: var(--omni-green) !important;
+            }
+
+            .form-control:focus {
+              border-color: var(--omni-green) !important;
+              box-shadow: 0 0 0 .12rem rgba(13, 219, 185, .18) !important;
+            }
+
+            #proBanner .btn.buy-now-btn {
+              color: var(--omni-green) !important;
+            }
+
+            .omni-dashboard .metric-card {
+              border-left: 4px solid var(--omni-green);
+              min-height: 132px;
+            }
+
+            .omni-dashboard .metric-icon {
+              align-items: center;
+              background: var(--omni-green-soft);
+              border-radius: 8px;
+              color: var(--omni-green-mid);
+              display: inline-flex;
+              font-size: 1.25rem;
+              height: 40px;
+              justify-content: center;
+              width: 40px;
+            }
+
+            .omni-dashboard .status-pill {
+              border-radius: 999px;
+              display: inline-block;
+              font-size: .75rem;
+              font-weight: 700;
+              padding: .25rem .65rem;
+              white-space: nowrap;
+            }
+
+            .omni-dashboard .status-due {
+              background: rgba(252, 213, 59, .18);
+              color: #946f00;
+            }
+
+            .omni-dashboard .status-given {
+              background: var(--omni-green-soft);
+              color: var(--omni-green-dark);
+            }
+
+            .omni-dashboard .status-late {
+              background: rgba(238, 91, 91, .14);
+              color: #b42323;
+            }
+
+            .omni-dashboard .alert-strip {
+              border-left: 4px solid;
+              border-radius: 6px;
+              padding: .9rem 1rem;
+            }
+
+            .omni-dashboard .alert-critical {
+              background: rgba(238, 91, 91, .08);
+              border-left-color: #ee5b5b;
+            }
+
+            .omni-dashboard .alert-warning {
+              background: rgba(252, 213, 59, .14);
+              border-left-color: #fcd53b;
+            }
+
+            .omni-dashboard .alert-info-soft {
+              background: rgba(13, 219, 185, .08);
+              border-left-color: var(--omni-green);
+            }
+
+            .omni-dashboard .chart-card {
+              min-height: 285px;
+            }
+
+            .omni-dashboard .donut-graph {
+              align-items: center;
+              aspect-ratio: 1;
+              background: conic-gradient(var(--omni-green) 0 68%, #fcd53b 68% 94%, #ee5b5b 94% 100%);
+              border-radius: 50%;
+              display: flex;
+              justify-content: center;
+              margin: 0 auto;
+              max-width: 170px;
+              position: relative;
+              width: 72%;
+            }
+
+            .omni-dashboard .donut-graph.alert-graph {
+              background: conic-gradient(#ee5b5b 0 39%, #fcd53b 39% 72%, var(--omni-green-dark) 72% 100%);
+            }
+
+            .omni-dashboard .donut-graph::after {
+              background: #ffffff;
+              border-radius: 50%;
+              content: "";
+              height: 62%;
+              position: absolute;
+              width: 62%;
+            }
+
+            .omni-dashboard .donut-graph span {
+              color: #001737;
+              font-size: 1.5rem;
+              font-weight: 700;
+              position: relative;
+              z-index: 1;
+            }
+
+            .omni-dashboard .legend-dot {
+              border-radius: 50%;
+              display: inline-block;
+              height: 10px;
+              margin-right: .45rem;
+              width: 10px;
+            }
+
+            .omni-dashboard .bar-track {
+              background: #edf2f7;
+              border-radius: 999px;
+              height: 10px;
+              overflow: hidden;
+            }
+
+            .omni-dashboard .bar-fill {
+              border-radius: inherit;
+              height: 100%;
+            }
+
+            .omni-dashboard .timeline-chart {
+              align-items: flex-end;
+              display: grid;
+              gap: .75rem;
+              grid-template-columns: repeat(8, minmax(38px, 1fr));
+              min-height: 170px;
+            }
+
+            .omni-dashboard .timeline-item {
+              min-width: 0;
+              text-align: center;
+            }
+
+            .omni-dashboard .timeline-bar {
+              align-items: flex-end;
+              background: #edf2f7;
+              border-radius: 8px;
+              display: flex;
+              height: 126px;
+              margin-bottom: .6rem;
+              overflow: hidden;
+            }
+
+            .omni-dashboard .timeline-fill {
+              background: linear-gradient(180deg, var(--omni-green-dark) 0%, var(--omni-green) 100%);
+              border-radius: 8px 8px 0 0;
+              min-height: 12px;
+              width: 100%;
+            }
+
+            .omni-dashboard .insight-card {
+              border-top: 3px solid var(--omni-green);
+              min-height: 100%;
+            }
+
+            .omni-dashboard .insight-number {
+              color: #001737;
+              font-size: 1.75rem;
+              font-weight: 700;
+              line-height: 1;
+            }
+
+            .omni-dashboard .line-chart {
+              height: 230px;
+              width: 100%;
+            }
+
+            .omni-dashboard .line-chart .axis {
+              stroke: #d8e2e7;
+              stroke-width: 1;
+            }
+
+            .omni-dashboard .line-chart .grid-line {
+              stroke: #edf2f7;
+              stroke-width: 1;
+            }
+
+            .omni-dashboard .line-chart .main-line {
+              fill: none;
+              stroke: var(--omni-green-dark);
+              stroke-linecap: round;
+              stroke-linejoin: round;
+              stroke-width: 4;
+            }
+
+            .omni-dashboard .line-chart .support-line {
+              fill: none;
+              stroke: #fcd53b;
+              stroke-linecap: round;
+              stroke-linejoin: round;
+              stroke-width: 3;
+            }
+
+            .omni-dashboard .line-chart .danger-line {
+              fill: none;
+              stroke: #ee5b5b;
+              stroke-linecap: round;
+              stroke-linejoin: round;
+              stroke-width: 3;
+            }
+
+            .omni-dashboard .line-chart circle {
+              fill: #ffffff;
+              stroke: var(--omni-green-dark);
+              stroke-width: 3;
+            }
+
+            .omni-dashboard .chart-note {
+              background: rgba(13, 219, 185, .08);
+              border-radius: 6px;
+              color: var(--omni-green-dark);
+              font-weight: 600;
+              padding: .75rem .9rem;
+            }
+
+            .omni-dashboard [id] {
+              scroll-margin-top: 150px;
+            }
+
+            @media (max-width: 575px) {
+              .omni-dashboard .timeline-chart {
+                grid-template-columns: repeat(4, minmax(0, 1fr));
+              }
+
+              .omni-dashboard .timeline-bar {
+                height: 96px;
+              }
+            }
+          </style>
+          <div class="omni-dashboard">
+            <div class="enterprise-hero">
+              <div class="row align-items-center">
+                <div class="col-lg-7 mb-3 mb-lg-0">
+                  <div class="page-kicker mb-2">Medication operations command center</div>
+                  <h3 class="font-weight-bold mb-2">Omnicell Medication Intelligence Dashboard</h3>
+                  <h6 class="font-weight-normal mb-0">A shift-level command view for medication orders, administration adherence, patient risk, alert severity, and nurse workload balance.</h6>
+                </div>
+                <div class="col-lg-5">
+                  <div class="d-flex align-items-center justify-content-lg-end flex-wrap hero-action-group">
+                    <div class="data-stamp mb-2" title="Data freshness: MAR, cabinet, alert queue, and nurse assignment feeds last synchronized at 02:18 PM.">
+                      <i class="mdi mdi-database-sync"></i>
+                      <div><span>Data freshness</span><strong>Synced 02:18 PM</strong></div>
+                    </div>
+                    <button type="button" class="btn btn-outline-inverse-info btn-icon-text mb-2">
+                      Refresh
+                      <i class="mdi mdi-refresh btn-icon-append"></i>
+                    </button>
+                    <button type="button" class="btn btn-outline-inverse-info btn-icon-text mb-2">
+                      Export
+                      <i class="mdi mdi-file-export btn-icon-append"></i>
+                    </button>
+                    <button type="button" class="btn btn-primary btn-icon-text mb-2">
+                      Create Order
+                      <i class="mdi mdi-plus btn-icon-append"></i>
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <div class="ops-status-strip">
+                <div class="ops-chip" title="Operating mode: live monitoring of medication orders, exceptions, and nurse assignment updates."><span>Operating mode</span><strong>Live shift view</strong></div>
+                <div class="ops-chip" title="Coverage: 8 active nurses and 1 float nurse available for verification rebalancing."><span>Coverage</span><strong>8 nurses + 1 float</strong></div>
+                <div class="ops-chip" title="Primary risk: late insulin cycle and IV/PCA verification queue are the top two safety risks."><span>Primary risk</span><strong>Insulin + IV verify</strong></div>
+                <div class="ops-chip" title="SLA target: keep on-time administration above 95% and critical alert age below 15 minutes."><span>SLA target</span><strong>95% on-time</strong></div>
+                <div class="ops-chip" title="Current action: rebalance two verification tasks from Nurse Ali to Nurse Patel."><span>Next action</span><strong>Rebalance workload</strong></div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-xl col-md-4 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Patients monitored: 48 active patients across ICU, Oncology, Cardiology, and Med-Surg.">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <span class="metric-icon"><i class="mdi mdi-account-multiple"></i></span>
+                      <span class="status-pill status-given">Live</span>
+                    </div>
+                    <h2 class="text-dark font-weight-bold mb-1">48</h2>
+                    <p class="mb-0 text-muted">Patients monitored</p>
+                    <span class="metric-trend up">+6 vs prior shift</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl col-md-4 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Medication orders: 126 scheduled items, including 20 due in the next hour and 7 late.">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <span class="metric-icon"><i class="mdi mdi-clipboard-text-outline"></i></span>
+                      <span class="status-pill status-due">Due</span>
+                    </div>
+                    <h2 class="text-dark font-weight-bold mb-1">126</h2>
+                    <p class="mb-0 text-muted">Medication orders</p>
+                    <span class="metric-trend warn">20 due next hour</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl col-md-4 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Open alerts: 18 total, with 7 critical alerts that need action before handoff.">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <span class="metric-icon"><i class="mdi mdi-alert-circle-outline"></i></span>
+                      <span class="status-pill status-late">7 high</span>
+                    </div>
+                    <h2 class="text-dark font-weight-bold mb-1">18</h2>
+                    <p class="mb-0 text-muted">Open clinical alerts</p>
+                    <span class="metric-trend risk">7 critical</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl col-md-4 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="On-time performance: 91% administered on schedule, 4 points under the 95% operating target.">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <span class="metric-icon"><i class="mdi mdi-clock-check-outline"></i></span>
+                      <span class="status-pill status-given">On time</span>
+                    </div>
+                    <h2 class="text-dark font-weight-bold mb-1">91%</h2>
+                    <p class="mb-0 text-muted">Administered on schedule</p>
+                    <span class="metric-trend warn">4 pts below target</span>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl col-md-4 col-sm-6 grid-margin stretch-card">
+                <div class="card metric-card" title="Nurses active: 8 nurses on Shift A, with one nurse above recommended workload capacity.">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <span class="metric-icon"><i class="mdi mdi-account-heart"></i></span>
+                      <span class="status-pill status-due">Shift A</span>
+                    </div>
+                    <h2 class="text-dark font-weight-bold mb-1">8</h2>
+                    <p class="mb-0 text-muted">Nurses active</p>
+                    <span class="metric-trend up">1 float available</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-lg-8 grid-margin stretch-card">
+                <div class="card ops-panel">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap mb-3">
+                      <h4 class="card-title mb-2">Decision Brief</h4>
+                      <span class="status-pill status-given mb-2">Updated from live queues</span>
+                    </div>
+                    <div class="decision-list">
+                      <div class="decision-item" title="Safety risk: late insulin cycle and unresolved verification tasks are increasing near handoff.">
+                        <i class="mdi mdi-shield-alert-outline"></i>
+                        <div><strong>Prioritize seven critical exceptions before shift handoff.</strong><p>Critical alert age is trending above the 15-minute SLA, led by Med-Surg insulin timing and Oncology PCA verification.</p></div>
+                      </div>
+                      <div class="decision-item" title="Workload action: Nurse Ali is at 94% capacity while Nurse Patel has verification headroom.">
+                        <i class="mdi mdi-source-branch"></i>
+                        <div><strong>Move two IV/PCA verification tasks to available coverage.</strong><p>Rebalancing from Nurse Ali to Nurse Patel is projected to reduce late-dose risk by 11% in the next pass window.</p></div>
+                      </div>
+                      <div class="decision-item" title="Patient insight: ICU and Oncology account for most high-risk patient growth this week.">
+                        <i class="mdi mdi-account-search-outline"></i>
+                        <div><strong>Watch ICU and Oncology for compounding medication demand.</strong><p>High-risk patients rose from 8 to 17, with transfer schedule retention and high medication counts driving complexity.</p></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 grid-margin stretch-card">
+                <div class="card ops-panel">
+                  <div class="card-body">
+                    <h4 class="card-title">Operational SLA Snapshot</h4>
+                    <div class="sla-grid">
+                      <div class="sla-row" title="On-time administration is currently 91% against a 95% target."><span>On-time administration</span><strong>91% / 95%</strong></div>
+                      <div class="sla-row" title="Critical alert age target is under 15 minutes. Current average is 18 minutes."><span>Critical alert age</span><strong>18m</strong></div>
+                      <div class="sla-row" title="Verification closure is 76%, below the 85% operating target."><span>Verification closure</span><strong>76%</strong></div>
+                      <div class="sla-row" title="Medication schedule retention after transfer is 83% today."><span>Transfer retention</span><strong>83%</strong></div>
+                    </div>
+                    <div class="chart-note mt-3">Executive readout: safety is stable, but the next one-hour window needs staffing intervention.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-xl-7 grid-margin stretch-card">
+                <div class="card chart-card-pro">
+                  <div class="card-body">
+                    <div class="chart-header">
+                      <div>
+                        <h4 class="card-title">3D Medication Risk Surface</h4>
+                        <p class="chart-subtitle">Unit-level operational risk scored from acuity, late administrations, open alerts, and verification load.</p>
+                      </div>
+                      <span class="status-pill status-late">High focus</span>
+                    </div>
+                    <div class="omni-3d-wrap">
+                      <canvas id="omni3dRiskChart" aria-label="3D medication risk surface by unit" role="img"></canvas>
+                    </div>
+                    <div class="graph-kpi-strip">
+                      <div class="graph-kpi" title="ICU currently has the highest composite medication risk score."><span>Peak risk unit</span><strong>ICU 92</strong><small>7 high-acuity patients</small></div>
+                      <div class="graph-kpi" title="Verification load includes PCA, IV pump, and second-nurse checks."><span>Verification load</span><strong>23 items</strong><small>5 due in 30 minutes</small></div>
+                      <div class="graph-kpi" title="Recommended operational move based on workload balance."><span>Recommended move</span><strong>Shift 2 tasks</strong><small>Ali to Patel</small></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-5 grid-margin stretch-card">
+                <div class="card chart-card-pro">
+                  <div class="card-body">
+                    <div class="chart-header">
+                      <div>
+                        <h4 class="card-title">Administration Performance</h4>
+                        <p class="chart-subtitle">Scheduled volume, administered volume, and on-time rate by hour.</p>
+                      </div>
+                      <span class="status-pill status-due">91% on-time</span>
+                    </div>
+                    <div class="chart-canvas-wrap">
+                      <canvas id="omniAdminPerformanceChart" aria-label="Administration performance mixed bar and line chart"></canvas>
+                    </div>
+                    <div class="chart-summary-list">
+                      <div class="chart-summary-item" title="The 10 AM window had the widest gap between scheduled and administered volume."><span>Largest gap</span><strong>10 AM</strong></div>
+                      <div class="chart-summary-item" title="The 1 PM medication pass has the next peak scheduled volume."><span>Next peak</span><strong>1 PM</strong></div>
+                      <div class="chart-summary-item" title="Adding verification coverage reduces projected late-dose risk."><span>Projected improvement</span><strong>+4 pts</strong></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-xl-6 grid-margin stretch-card">
+                <div class="card chart-card-pro">
+                  <div class="card-body">
+                    <div class="chart-header">
+                      <div>
+                        <h4 class="card-title">Alert Severity and Root Cause</h4>
+                        <p class="chart-subtitle">Criticality distribution mapped to operational causes for faster triage.</p>
+                      </div>
+                      <span class="status-pill status-late">7 critical</span>
+                    </div>
+                    <div class="chart-canvas-wrap compact">
+                      <canvas id="omniAlertSeverityChart" aria-label="Alert severity doughnut chart"></canvas>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-6 grid-margin stretch-card">
+                <div class="card chart-card-pro">
+                  <div class="card-body">
+                    <div class="chart-header">
+                      <div>
+                        <h4 class="card-title">Nurse Capacity Balance</h4>
+                        <p class="chart-subtitle">Assignment load and late-risk signal by nurse for safe rebalancing.</p>
+                      </div>
+                      <span class="status-pill status-due">1 overloaded</span>
+                    </div>
+                    <div class="chart-canvas-wrap compact">
+                      <canvas id="omniNurseCapacityChart" aria-label="Nurse capacity horizontal bar chart"></canvas>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-xl-4 col-md-6 grid-margin stretch-card">
+                <div class="card chart-card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <h4 class="card-title mb-0">Administration Status</h4>
+                      <span class="text-muted">126 orders</span>
+                    </div>
+                    <div class="donut-graph mb-4" aria-label="Administration status chart" title="Administration status: 86 given, 33 due or scheduled, 7 late. On-time performance is 91%.">
+                      <span>91%</span>
+                    </div>
+                    <div class="d-flex justify-content-between flex-wrap">
+                      <span class="mb-2"><i class="legend-dot" style="background:var(--omni-green);"></i>Given 86</span>
+                      <span class="mb-2"><i class="legend-dot" style="background:#fcd53b;"></i>Due 33</span>
+                      <span class="mb-2"><i class="legend-dot" style="background:#ee5b5b;"></i>Late 7</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-md-6 grid-margin stretch-card">
+                <div class="card chart-card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                      <h4 class="card-title mb-0">Alert Severity Mix</h4>
+                      <span class="badge badge-danger">18 total</span>
+                    </div>
+                    <div class="mb-4">
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Critical</span>
+                        <strong>7</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:39%; background:#ee5b5b;" title="Critical alerts: 7. Most are late administration and insulin verification issues."></div>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Warning</span>
+                        <strong>6</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:33%; background:#fcd53b;" title="Warning alerts: 6. Dose verification and near-due medications need review."></div>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Info</span>
+                        <strong>5</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:28%; background:var(--omni-green-dark);" title="Informational alerts: 5. Mostly patient transfer and schedule-retained notices."></div>
+                      </div>
+                    </div>
+                    <div class="donut-graph alert-graph" aria-label="Alert severity donut chart" title="Alert mix: 39% critical, 33% warning, 28% informational.">
+                      <span>18</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 col-md-12 grid-margin stretch-card">
+                <div class="card chart-card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-4">
+                      <h4 class="card-title mb-0">Nurse Workload</h4>
+                      <span class="text-muted">Assigned items</span>
+                    </div>
+                    <div class="mb-4">
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Nurse Patel</span>
+                        <strong>14</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:93%; background:var(--omni-green);" title="Nurse Patel: 14 assigned, 12 administered, 0 late."></div>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Nurse Ali</span>
+                        <strong>13</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:87%; background:var(--omni-green-dark);" title="Nurse Ali: 13 assigned, 10 administered, 2 late. Load is above target."></div>
+                      </div>
+                    </div>
+                    <div class="mb-4">
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Nurse Jackson</span>
+                        <strong>11</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:73%; background:#fcd53b;" title="Nurse Jackson: 11 assigned, 9 administered, 1 late."></div>
+                      </div>
+                    </div>
+                    <div>
+                      <div class="d-flex justify-content-between mb-2">
+                        <span>Nurse Rivera</span>
+                        <strong>9</strong>
+                      </div>
+                      <div class="bar-track">
+                        <div class="bar-fill" style="width:60%; background:var(--omni-green-mid);" title="Nurse Rivera: 9 assigned, 7 administered, 0 late."></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <section id="patients-insights" class="mb-4">
+              <div class="row">
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Patient Insights</h4>
+                      <div class="row text-center">
+                        <div class="col-6 mb-4">
+                          <div class="insight-number">48</div>
+                          <p class="text-muted mb-0">Active patients</p>
+                        </div>
+                        <div class="col-6 mb-4">
+                          <div class="insight-number">12</div>
+                          <p class="text-muted mb-0">High acuity</p>
+                        </div>
+                        <div class="col-6">
+                          <div class="insight-number">6</div>
+                          <p class="text-muted mb-0">Transfers today</p>
+                        </div>
+                        <div class="col-6">
+                          <div class="insight-number">3.4</div>
+                          <p class="text-muted mb-0">Avg meds / patient</p>
+                        </div>
+                      </div>
+                      <div class="chart-note mt-4">Deep insight: ICU and Oncology patients account for 57% of delayed administrations.</div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Patient Risk Trend</h4>
+                      <svg class="line-chart" viewBox="0 0 420 230" role="img" aria-label="Patient risk trend line chart">
+                        <line class="grid-line" x1="40" y1="40" x2="390" y2="40"></line>
+                        <line class="grid-line" x1="40" y1="90" x2="390" y2="90"></line>
+                        <line class="grid-line" x1="40" y1="140" x2="390" y2="140"></line>
+                        <line class="axis" x1="40" y1="190" x2="390" y2="190"></line>
+                        <line class="axis" x1="40" y1="25" x2="40" y2="190"></line>
+                        <path class="main-line" d="M45 154 L95 142 L145 132 L195 105 L245 116 L295 78 L345 86 L390 64"><title>Patient risk trend: high-risk patients rose from 8 on Monday to 17 today. ICU and Oncology drive the increase.</title></path>
+                        <circle cx="45" cy="154" r="5"><title>Monday: 8 high-risk patients</title></circle>
+                        <circle cx="95" cy="142" r="5"><title>Tuesday: 9 high-risk patients</title></circle>
+                        <circle cx="145" cy="132" r="5"><title>Wednesday: 10 high-risk patients</title></circle>
+                        <circle cx="195" cy="105" r="5"><title>Thursday: 13 high-risk patients</title></circle>
+                        <circle cx="245" cy="116" r="5"><title>Friday: 12 high-risk patients</title></circle>
+                        <circle cx="295" cy="78" r="5"><title>Saturday: 16 high-risk patients</title></circle>
+                        <circle cx="345" cy="86" r="5"><title>Sunday: 15 high-risk patients</title></circle>
+                        <circle cx="390" cy="64" r="5"><title>Today: 17 high-risk patients</title></circle>
+                        <text x="40" y="215" font-size="12" fill="#68798a">Mon</text>
+                        <text x="188" y="215" font-size="12" fill="#68798a">Thu</text>
+                        <text x="354" y="215" font-size="12" fill="#68798a">Today</text>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Patients by Unit</h4>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>ICU</span><strong>16</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:88%; background:var(--omni-green-dark);"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Oncology</span><strong>11</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:62%; background:var(--omni-green);"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Cardiology</span><strong>9</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:50%; background:var(--omni-green-mid);"></div></div>
+                      </div>
+                      <div>
+                        <div class="d-flex justify-content-between mb-2"><span>Med-Surg</span><strong>12</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:67%; background:#fcd53b;"></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="administration-insights" class="mb-4">
+              <div class="row">
+                <div class="col-lg-8 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center justify-content-between flex-wrap mb-3">
+                        <h4 class="card-title mb-2">Administration Analytics</h4>
+                        <span class="text-muted mb-2">Scheduled vs administered</span>
+                      </div>
+                      <svg class="line-chart" viewBox="0 0 760 230" role="img" aria-label="Scheduled versus administered line chart">
+                        <line class="grid-line" x1="45" y1="45" x2="725" y2="45"></line>
+                        <line class="grid-line" x1="45" y1="90" x2="725" y2="90"></line>
+                        <line class="grid-line" x1="45" y1="135" x2="725" y2="135"></line>
+                        <line class="axis" x1="45" y1="190" x2="725" y2="190"></line>
+                        <line class="axis" x1="45" y1="25" x2="45" y2="190"></line>
+                        <path class="support-line" d="M55 142 L150 112 L245 88 L340 104 L435 74 L530 82 L625 66 L720 58"><title>Scheduled doses: peak volume at 1 PM with 29 scheduled administrations.</title></path>
+                        <path class="main-line" d="M55 158 L150 126 L245 96 L340 122 L435 88 L530 92 L625 78 L720 64"><title>Administered doses: gap narrows after 10 AM nurse redistribution.</title></path>
+                        <text x="55" y="215" font-size="12" fill="#68798a">07 AM</text>
+                        <text x="244" y="215" font-size="12" fill="#68798a">09 AM</text>
+                        <text x="433" y="215" font-size="12" fill="#68798a">11 AM</text>
+                        <text x="622" y="215" font-size="12" fill="#68798a">01 PM</text>
+                      </svg>
+                      <div class="d-flex flex-wrap">
+                        <span class="me-4 mb-2"><i class="legend-dot" style="background:#fcd53b;"></i>Scheduled doses</span>
+                        <span class="me-4 mb-2"><i class="legend-dot" style="background:var(--omni-green-dark);"></i>Administered doses</span>
+                        <span class="mb-2 text-muted">Gap narrows after 10 AM nursing redistribution.</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Administration by Route</h4>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Oral</span><strong>54</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:90%; background:var(--omni-green);"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>IV / pump</span><strong>32</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:62%; background:var(--omni-green-dark);"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Subcutaneous</span><strong>21</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:44%; background:var(--omni-green-mid);"></div></div>
+                      </div>
+                      <div class="chart-note">Insight: IV pump work creates the highest verification load per dose.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="alerts-insights" class="mb-4">
+              <div class="row">
+                <div class="col-lg-5 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Alert Intelligence</h4>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Late administration</span><strong>7</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:78%; background:#ee5b5b;"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Dose verification</span><strong>5</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:56%; background:#fcd53b;"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Patient transfer</span><strong>4</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:44%; background:var(--omni-green-dark);"></div></div>
+                      </div>
+                      <div>
+                        <div class="d-flex justify-content-between mb-2"><span>Inventory mismatch</span><strong>2</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:22%; background:var(--omni-green-mid);"></div></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-7 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Alert Trend</h4>
+                      <svg class="line-chart" viewBox="0 0 640 230" role="img" aria-label="Alert trend line chart">
+                        <line class="grid-line" x1="45" y1="50" x2="605" y2="50"></line>
+                        <line class="grid-line" x1="45" y1="100" x2="605" y2="100"></line>
+                        <line class="grid-line" x1="45" y1="150" x2="605" y2="150"></line>
+                        <line class="axis" x1="45" y1="190" x2="605" y2="190"></line>
+                        <line class="axis" x1="45" y1="30" x2="45" y2="190"></line>
+                        <path class="danger-line" d="M55 170 L135 148 L215 126 L295 134 L375 94 L455 104 L535 72 L600 82"><title>Critical alerts trend: rose from 3 to 7 over the week; late administrations are the main contributor.</title></path>
+                        <path class="main-line" d="M55 142 L135 134 L215 118 L295 106 L375 112 L455 88 L535 96 L600 74"><title>Resolved alerts trend: resolution rate improved as nurse workload was rebalanced.</title></path>
+                        <text x="55" y="215" font-size="12" fill="#68798a">Mon</text>
+                        <text x="292" y="215" font-size="12" fill="#68798a">Thu</text>
+                        <text x="555" y="215" font-size="12" fill="#68798a">Today</text>
+                      </svg>
+                      <div class="d-flex flex-wrap">
+                        <span class="me-4 mb-2"><i class="legend-dot" style="background:#ee5b5b;"></i>Critical alerts</span>
+                        <span class="me-4 mb-2"><i class="legend-dot" style="background:var(--omni-green-dark);"></i>Resolved alerts</span>
+                        <span class="mb-2 text-muted">Resolved alerts are rising, but late administration remains the biggest driver.</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <div class="row">
+              <div class="col-12 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap mb-4">
+                      <h4 class="card-title mb-2">Hourly Administration Timeline</h4>
+                      <span class="text-muted mb-2">Orders administered by hour</span>
+                    </div>
+                    <div class="timeline-chart">
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:42%;" title="07 AM: 12 administrations completed. Low delay risk."></div></div>
+                        <strong>12</strong>
+                        <p class="text-muted mb-0">07 AM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:82%;" title="08 AM: 24 administrations completed. Peak medication pass window."></div></div>
+                        <strong>24</strong>
+                        <p class="text-muted mb-0">08 AM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:70%;" title="09 AM: 20 administrations completed. Verification queue is elevated."></div></div>
+                        <strong>20</strong>
+                        <p class="text-muted mb-0">09 AM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:58%;" title="10 AM: 17 administrations completed. On-time rate recovering."></div></div>
+                        <strong>17</strong>
+                        <p class="text-muted mb-0">10 AM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:36%;" title="11 AM: 10 administrations completed. Lowest volume hour."></div></div>
+                        <strong>10</strong>
+                        <p class="text-muted mb-0">11 AM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:64%;" title="12 PM: 18 administrations completed. Lunch-hour coverage adequate."></div></div>
+                        <strong>18</strong>
+                        <p class="text-muted mb-0">12 PM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:48%;" title="01 PM: 14 administrations completed. Two doses due soon."></div></div>
+                        <strong>14</strong>
+                        <p class="text-muted mb-0">01 PM</p>
+                      </div>
+                      <div class="timeline-item">
+                        <div class="timeline-bar"><div class="timeline-fill" style="height:40%;" title="02 PM: 11 administrations completed. Watch next insulin cycle."></div></div>
+                        <strong>11</strong>
+                        <p class="text-muted mb-0">02 PM</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-12 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap mb-3">
+                      <h4 class="card-title mb-2">Filters</h4>
+                      <span class="text-muted mb-2">Dummy view: Today, 07:00 AM - 07:00 PM</span>
+                    </div>
+                    <div class="row">
+                      <div class="col-lg-2 col-md-4 mb-3">
+                        <label class="text-muted mb-1">Patient</label>
+                        <select class="form-control">
+                          <option>All patients</option>
+                          <option>Maria Gomez</option>
+                          <option>Robert Singh</option>
+                        </select>
+                      </div>
+                      <div class="col-lg-2 col-md-4 mb-3">
+                        <label class="text-muted mb-1">Unit</label>
+                        <select class="form-control">
+                          <option>All units</option>
+                          <option>ICU</option>
+                          <option>Oncology</option>
+                          <option>Cardiology</option>
+                        </select>
+                      </div>
+                      <div class="col-lg-2 col-md-4 mb-3">
+                        <label class="text-muted mb-1">Medication</label>
+                        <select class="form-control">
+                          <option>All items</option>
+                          <option>Antibiotics</option>
+                          <option>Insulin</option>
+                          <option>Pain management</option>
+                        </select>
+                      </div>
+                      <div class="col-lg-2 col-md-4 mb-3">
+                        <label class="text-muted mb-1">Nurse</label>
+                        <select class="form-control">
+                          <option>All nurses</option>
+                          <option>Nurse Patel</option>
+                          <option>Nurse Jackson</option>
+                          <option>Nurse Rivera</option>
+                        </select>
+                      </div>
+                      <div class="col-lg-2 col-md-4 mb-3">
+                        <label class="text-muted mb-1">Alert status</label>
+                        <select class="form-control">
+                          <option>All alerts</option>
+                          <option>Critical</option>
+                          <option>Warning</option>
+                          <option>Resolved</option>
+                        </select>
+                      </div>
+                      <div class="col-lg-2 col-md-4 mb-3 d-flex align-items-end">
+                        <button type="button" class="btn btn-primary w-100">Apply Filters</button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-xl-8 grid-margin stretch-card" id="med-orders">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap mb-3">
+                      <h4 class="card-title mb-2">Patients - Item Administration</h4>
+                      <button type="button" class="btn btn-outline-inverse-info btn-sm mb-2">
+                        <i class="mdi mdi-filter-variant me-1"></i> Filter this table
+                      </button>
+                    </div>
+                    <div class="table-responsive">
+                      <table class="table table-hover">
+                        <thead>
+                          <tr>
+                            <th>Patient</th>
+                            <th>Med order / item</th>
+                            <th>Dosage</th>
+                            <th>Scheduled time</th>
+                            <th>Last administered</th>
+                            <th>Nurse</th>
+                            <th>Status</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>Maria Gomez<br><small class="text-muted">ICU 204</small></td>
+                            <td>Vancomycin IV</td>
+                            <td>1 g</td>
+                            <td>08:00 AM</td>
+                            <td>07:58 AM</td>
+                            <td>Nurse Patel</td>
+                            <td><span class="status-pill status-given">Given</span></td>
+                          </tr>
+                          <tr>
+                            <td>Robert Singh<br><small class="text-muted">Cardiology 118</small></td>
+                            <td>Metoprolol</td>
+                            <td>25 mg</td>
+                            <td>08:30 AM</td>
+                            <td>06:29 AM</td>
+                            <td>Nurse Jackson</td>
+                            <td><span class="status-pill status-due">Due soon</span></td>
+                          </tr>
+                          <tr>
+                            <td>Elaine Chen<br><small class="text-muted">Oncology 312</small></td>
+                            <td>Morphine PCA check</td>
+                            <td>2 mg lockout</td>
+                            <td>09:00 AM</td>
+                            <td>05:03 AM</td>
+                            <td>Nurse Rivera</td>
+                            <td><span class="status-pill status-due">Scheduled</span></td>
+                          </tr>
+                          <tr>
+                            <td>James Walker<br><small class="text-muted">Med-Surg 410</small></td>
+                            <td>Insulin Lispro</td>
+                            <td>4 units</td>
+                            <td>07:45 AM</td>
+                            <td>06:02 AM</td>
+                            <td>Nurse Ali</td>
+                            <td><span class="status-pill status-late">Late</span></td>
+                          </tr>
+                          <tr>
+                            <td>Ana Brooks<br><small class="text-muted">Pediatrics 221</small></td>
+                            <td>Acetaminophen</td>
+                            <td>325 mg</td>
+                            <td>10:00 AM</td>
+                            <td>02:01 AM</td>
+                            <td>Nurse Patel</td>
+                            <td><span class="status-pill status-due">Pending</span></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-4 grid-margin stretch-card" id="alerts">
+                <div class="card">
+                  <div class="card-body">
+                    <div class="d-flex align-items-center justify-content-between mb-3">
+                      <h4 class="card-title mb-0">All Alerts for Above Patients</h4>
+                      <span class="badge badge-danger">18</span>
+                    </div>
+                    <div class="alert-strip alert-critical mb-3">
+                      <h6 class="font-weight-bold mb-1">Insulin overdue</h6>
+                      <p class="mb-1">James Walker is 22 minutes past scheduled administration.</p>
+                      <small class="text-muted">Assigned to Nurse Ali</small>
+                    </div>
+                    <div class="alert-strip alert-warning mb-3">
+                      <h6 class="font-weight-bold mb-1">Dose verification needed</h6>
+                      <p class="mb-1">Morphine PCA check requires second nurse verification.</p>
+                      <small class="text-muted">Elaine Chen - Oncology 312</small>
+                    </div>
+                    <div class="alert-strip alert-info-soft mb-3">
+                      <h6 class="font-weight-bold mb-1">Patient transfer</h6>
+                      <p class="mb-1">Maria Gomez moved from ICU 202 to ICU 204.</p>
+                      <small class="text-muted">Medication schedule retained</small>
+                    </div>
+                    <div class="alert-strip alert-warning">
+                      <h6 class="font-weight-bold mb-1">Next dose due soon</h6>
+                      <p class="mb-1">Metoprolol is due in 15 minutes for Robert Singh.</p>
+                      <small class="text-muted">Assigned to Nurse Jackson</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="col-lg-5 grid-margin stretch-card" id="nurse-dashboard">
+                <div class="card">
+                  <div class="card-body">
+                    <h4 class="card-title">Nurse Dashboard</h4>
+                    <div class="table-responsive">
+                      <table class="table">
+                        <thead>
+                          <tr>
+                            <th>Nurse</th>
+                            <th>Assigned</th>
+                            <th>Given</th>
+                            <th>Late</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>Nurse Patel</td>
+                            <td>14</td>
+                            <td>12</td>
+                            <td><span class="text-success">0</span></td>
+                          </tr>
+                          <tr>
+                            <td>Nurse Jackson</td>
+                            <td>11</td>
+                            <td>9</td>
+                            <td><span class="text-warning">1</span></td>
+                          </tr>
+                          <tr>
+                            <td>Nurse Rivera</td>
+                            <td>9</td>
+                            <td>7</td>
+                            <td><span class="text-success">0</span></td>
+                          </tr>
+                          <tr>
+                            <td>Nurse Ali</td>
+                            <td>13</td>
+                            <td>10</td>
+                            <td><span class="text-danger">2</span></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-7 grid-margin stretch-card">
+                <div class="card">
+                  <div class="card-body">
+                    <h4 class="card-title">Which Nurse Administered That Item</h4>
+                    <div class="table-responsive">
+                      <table class="table table-hover">
+                        <thead>
+                          <tr>
+                            <th>Time</th>
+                            <th>Patient</th>
+                            <th>Item</th>
+                            <th>Administered by</th>
+                            <th>Route</th>
+                            <th>Result</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td>07:58 AM</td>
+                            <td>Maria Gomez</td>
+                            <td>Vancomycin IV</td>
+                            <td>Nurse Patel</td>
+                            <td>IV pump</td>
+                            <td><span class="status-pill status-given">Verified</span></td>
+                          </tr>
+                          <tr>
+                            <td>06:29 AM</td>
+                            <td>Robert Singh</td>
+                            <td>Metoprolol</td>
+                            <td>Nurse Jackson</td>
+                            <td>Oral</td>
+                            <td><span class="status-pill status-given">Verified</span></td>
+                          </tr>
+                          <tr>
+                            <td>06:02 AM</td>
+                            <td>James Walker</td>
+                            <td>Insulin Lispro</td>
+                            <td>Nurse Ali</td>
+                            <td>Subcutaneous</td>
+                            <td><span class="status-pill status-due">Needs review</span></td>
+                          </tr>
+                          <tr>
+                            <td>05:03 AM</td>
+                            <td>Elaine Chen</td>
+                            <td>Morphine PCA check</td>
+                            <td>Nurse Rivera</td>
+                            <td>PCA pump</td>
+                            <td><span class="status-pill status-given">Verified</span></td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <section class="mb-4">
+              <div class="row">
+                <div class="col-lg-8 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center justify-content-between flex-wrap mb-3">
+                        <h4 class="card-title mb-2">Nurse Performance Trend</h4>
+                        <span class="text-muted mb-2">Average response time vs on-time rate</span>
+                      </div>
+                      <svg class="line-chart" viewBox="0 0 760 230" role="img" aria-label="Nurse performance trend line chart">
+                        <line class="grid-line" x1="45" y1="45" x2="725" y2="45"></line>
+                        <line class="grid-line" x1="45" y1="90" x2="725" y2="90"></line>
+                        <line class="grid-line" x1="45" y1="135" x2="725" y2="135"></line>
+                        <line class="axis" x1="45" y1="190" x2="725" y2="190"></line>
+                        <line class="axis" x1="45" y1="25" x2="45" y2="190"></line>
+                        <path class="main-line" d="M55 98 L150 92 L245 86 L340 84 L435 76 L530 70 L625 68 L720 62"><title>Nurse on-time rate: improved from 86% to 94% during this shift.</title></path>
+                        <path class="danger-line" d="M55 84 L150 96 L245 118 L340 112 L435 132 L530 146 L625 154 L720 164"><title>Average response minutes: reduced from 18 minutes to 11 minutes.</title></path>
+                        <text x="55" y="215" font-size="12" fill="#68798a">07 AM</text>
+                        <text x="245" y="215" font-size="12" fill="#68798a">09 AM</text>
+                        <text x="435" y="215" font-size="12" fill="#68798a">11 AM</text>
+                        <text x="625" y="215" font-size="12" fill="#68798a">01 PM</text>
+                      </svg>
+                      <div class="d-flex flex-wrap">
+                        <span class="me-4 mb-2"><i class="legend-dot" style="background:var(--omni-green-dark);"></i>On-time rate improving</span>
+                        <span class="me-4 mb-2"><i class="legend-dot" style="background:#ee5b5b;"></i>Response minutes reducing</span>
+                        <span class="mb-2 text-muted">Best shift action: reassign 2 IV verifications from Nurse Ali to Nurse Patel.</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Nurse Capacity Signal</h4>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Patel</span><strong>76%</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:76%; background:var(--omni-green);"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Ali</span><strong>94%</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:94%; background:#ee5b5b;"></div></div>
+                      </div>
+                      <div class="mb-4">
+                        <div class="d-flex justify-content-between mb-2"><span>Jackson</span><strong>82%</strong></div>
+                        <div class="bar-track"><div class="bar-fill" style="width:82%; background:#fcd53b;"></div></div>
+                      </div>
+                      <div class="chart-note">Insight: Nurse Ali is above the target load threshold, matching the late insulin alert cluster.</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="reports-insights" class="mb-4">
+              <div class="row">
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <div class="d-flex align-items-center justify-content-between mb-3">
+                        <h4 class="card-title mb-0">Reports</h4>
+                        <span class="status-pill status-given">Ready</span>
+                      </div>
+                      <p class="text-muted">Daily operations snapshot for med orders, patient safety, nurse workload, and alert resolution.</p>
+                      <div class="row text-center mt-4">
+                        <div class="col-6 mb-4">
+                          <div class="insight-number">94%</div>
+                          <p class="text-muted mb-0">Safety score</p>
+                        </div>
+                        <div class="col-6 mb-4">
+                          <div class="insight-number">11m</div>
+                          <p class="text-muted mb-0">Avg response</p>
+                        </div>
+                        <div class="col-6">
+                          <div class="insight-number">7</div>
+                          <p class="text-muted mb-0">Open criticals</p>
+                        </div>
+                        <div class="col-6">
+                          <div class="insight-number">3</div>
+                          <p class="text-muted mb-0">Units at risk</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Weekly Safety Index</h4>
+                      <svg class="line-chart" viewBox="0 0 420 230" role="img" aria-label="Weekly safety index line chart">
+                        <line class="grid-line" x1="40" y1="45" x2="390" y2="45"></line>
+                        <line class="grid-line" x1="40" y1="95" x2="390" y2="95"></line>
+                        <line class="grid-line" x1="40" y1="145" x2="390" y2="145"></line>
+                        <line class="axis" x1="40" y1="190" x2="390" y2="190"></line>
+                        <line class="axis" x1="40" y1="25" x2="40" y2="190"></line>
+                        <path class="main-line" d="M45 138 L95 126 L145 118 L195 96 L245 102 L295 82 L345 72 L390 58"><title>Weekly safety index: improved from 88 to 94. Biggest gain came from faster alert resolution.</title></path>
+                        <text x="40" y="215" font-size="12" fill="#68798a">Mon</text>
+                        <text x="188" y="215" font-size="12" fill="#68798a">Thu</text>
+                        <text x="354" y="215" font-size="12" fill="#68798a">Today</text>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-4 grid-margin stretch-card">
+                  <div class="card insight-card">
+                    <div class="card-body">
+                      <h4 class="card-title">Executive Summary</h4>
+                      <div class="alert-strip alert-info-soft mb-3">
+                        <h6 class="font-weight-bold mb-1">Administration reliability improved</h6>
+                        <p class="mb-0">On-time rate is up 6 points from the prior shift.</p>
+                      </div>
+                      <div class="alert-strip alert-warning mb-3">
+                        <h6 class="font-weight-bold mb-1">Watch ICU verification load</h6>
+                        <p class="mb-0">IV and PCA checks are creating queue pressure.</p>
+                      </div>
+                      <div class="alert-strip alert-critical">
+                        <h6 class="font-weight-bold mb-1">Action required</h6>
+                        <p class="mb-0">Resolve 7 critical alerts before shift handoff.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+          <div class="d-none" aria-hidden="true">
+					<div class="row">
+						<div class="col-sm-6 mb-4 mb-xl-0">
+							<div class="d-lg-flex align-items-center">
+								<div>
+									<h3 class="text-dark font-weight-bold mb-2">Hi, welcome back!</h3>
+									<h6 class="font-weight-normal mb-2">Last login was 23 hours ago. View details</h6>
+								</div>
+								<div class="ms-lg-5 d-lg-flex d-none">
+										<button type="button" class="btn bg-white btn-icon">
+											<i class="mdi mdi-view-grid text-success"></i>
+									</button>
+										<button type="button" class="btn bg-white btn-icon ms-2">
+											<i class="mdi mdi-format-list-bulleted font-weight-bold text-primary"></i>
+										</button>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-6">
+							<div class="d-flex align-items-center justify-content-md-end">
+								<div class="pe-1 mb-3 mb-xl-0">
+										<button type="button" class="btn btn-outline-inverse-info btn-icon-text">
+											Feedback
+											<i class="mdi mdi-message-outline btn-icon-append"></i>                          
+										</button>
+								</div>
+								<div class="pe-1 mb-3 mb-xl-0">
+										<button type="button" class="btn btn-outline-inverse-info btn-icon-text">
+											Help
+											<i class="mdi mdi-help-circle-outline btn-icon-append"></i>                          
+									</button>
+								</div>
+								<div class="pe-1 mb-3 mb-xl-0">
+										<button type="button" class="btn btn-outline-inverse-info btn-icon-text">
+											Print
+											<i class="mdi mdi-printer btn-icon-append"></i>                          
+										</button>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row mt-4">
+						<div class="col-lg-8 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body">
+									<div class="row">
+										<div class="col-lg-4">
+											<h4 class="card-title">Sales Difference</h4>
+											<canvas id="salesDifference"></canvas>
+											<p class="mt-3 mb-4 mb-lg-0">Lorem ipsum dolor sit amet,
+												consectetur adipisicing elit.
+											</p>
+										</div>
+										<div class="col-lg-5">
+											<h4 class="card-title">Best Sellers</h4>
+											<div class="row">
+												<div class="col-sm-4">
+													<ul class="graphl-legend-rectangle">
+														<li><span class="bg-danger"></span>Automotive</li>
+														<li><span class="bg-warning"></span>Books</li>
+														<li><span class="bg-info"></span>Software</li>
+														<li><span class="bg-success"></span>Video games</li>
+													</ul>
+												</div>
+												<div class="col-sm-8 grid-margin">
+													<canvas id="bestSellers"></canvas>
+												</div>
+											</div>
+											<p class="mt-3 mb-4 mb-lg-0">Lorem ipsum dolor sit amet,
+												consectetur adipisicing elit.
+											</p>
+										</div>
+										<div class="col-lg-3">
+											<h4 class="card-title">Social Media Statistics</h4>
+											<div class="row">
+												<div class="col-sm-12">
+													<div class="progress progress-lg grouped mb-2">
+														<div class="progress-bar  bg-danger" role="progressbar" style="width: 40%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+														<div class="progress-bar bg-info" role="progressbar" style="width: 10%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+														<div class="progress-bar bg-warning" role="progressbar" style="width: 20%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+														<div class="progress-bar bg-success" role="progressbar" style="width: 30%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+													</div>
+												</div>
+												<div class="col-sm-12">
+													<ul class="graphl-legend-rectangle">
+														<li><span class="bg-danger"></span>Instagram (15%)</li>
+														<li><span class="bg-warning"></span>Facebook (20%)</li>
+														<li><span class="bg-info"></span>Website (25%)</li>
+														<li><span class="bg-success"></span>Youtube (40%)</li>
+													</ul>
+												</div>
+											</div>
+											<p class="mb-0 mt-2">Lorem ipsum dolor sit amet,
+												consectetur adipisicing elit.
+											</p>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-4 mb-3 mb-lg-0">
+							<div class="card congratulation-bg text-center">
+								<div class="card-body pb-0">
+									<img src="images/dashboard/face29.png" alt="">  
+									<h2 class="mt-3 text-white mb-3 font-weight-bold">Congratulations
+										Johnson
+									</h2>
+									<p>You have done 57.6% more sales today. 
+										Check your new badge in your profile.
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-8 flex-column d-flex stretch-card">
+							<div class="row">
+								<div class="col-lg-4 d-flex grid-margin stretch-card">
+									<div class="card bg-primary">
+										<div class="card-body text-white">
+											<h3 class="font-weight-bold mb-3">18,39 (75GB)</h3>
+											<div class="progress mb-3">
+												<div class="progress-bar  bg-warning" role="progressbar" style="width: 40%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+											</div>
+											<p class="pb-0 mb-0">Bandwidth usage</p>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-4 d-flex grid-margin stretch-card">
+									<div class="card sale-diffrence-border">
+										<div class="card-body">
+											<h2 class="text-dark mb-2 font-weight-bold">$6475</h2>
+											<h4 class="card-title mb-2">Sales Difference</h4>
+											<small class="text-muted">APRIL 2019</small>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-4 d-flex grid-margin stretch-card">
+									<div class="card sale-visit-statistics-border">
+										<div class="card-body">
+											<h2 class="text-dark mb-2 font-weight-bold">$3479</h2>
+											<h4 class="card-title mb-2">Visit Statistics</h4>
+											<small class="text-muted">APRIL 2019</small>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div class="row">
+								<div class="col-sm-12 grid-margin d-flex stretch-card">
+									<div class="card">
+										<div class="card-body">
+											<div class="d-flex align-items-center justify-content-between">
+												<h4 class="card-title mb-2">Sales Difference</h4>
+												<div class="dropdown">
+													<a href="#" class="text-success btn btn-link  px-1"><i class="mdi mdi-refresh"></i></a>
+													<a href="#" class="text-success btn btn-link px-1 dropdown-toggle dropdown-arrow-none" data-bs-toggle="dropdown" id="settingsDropdownsales">
+														<i class="mdi mdi-dots-horizontal"></i></a>
+														<div class="dropdown-menu dropdown-menu-right navbar-dropdown" aria-labelledby="settingsDropdownsales">
+															<a class="dropdown-item">
+																<i class="mdi mdi-grease-pencil text-primary"></i>
+																Edit
+															</a>
+															<a class="dropdown-item">
+																<i class="mdi mdi-delete text-primary"></i>
+																Delete
+															</a>
+														</div>
+												</div>
+											</div>
+											<div>
+												<ul class="nav nav-tabs tab-no-active-fill" role="tablist">
+													<li class="nav-item">
+														<a class="nav-link active ps-2 pe-2" id="revenue-for-last-month-tab" data-bs-toggle="tab" href="#revenue-for-last-month" role="tab" aria-controls="revenue-for-last-month" aria-selected="true">Revenue for last month</a>
+													</li>
+													<li class="nav-item">
+														<a class="nav-link ps-2 pe-2" id="server-loading-tab" data-bs-toggle="tab" href="#server-loading" role="tab" aria-controls="server-loading" aria-selected="false">Server loading</a>
+													</li>
+													<li class="nav-item">
+														<a class="nav-link ps-2 pe-2" id="data-managed-tab" data-bs-toggle="tab" href="#data-managed" role="tab" aria-controls="data-managed" aria-selected="false">Data managed</a>
+													</li>
+													<li class="nav-item">
+														<a class="nav-link ps-2 pe-2" id="sales-by-traffic-tab" data-bs-toggle="tab" href="#sales-by-traffic" role="tab" aria-controls="sales-by-traffic" aria-selected="false">Sales by traffic</a>
+													</li>
+												</ul>
+												<div class="tab-content tab-no-active-fill-tab-content">
+													<div class="tab-pane fade show active" id="revenue-for-last-month" role="tabpanel" aria-labelledby="revenue-for-last-month-tab">
+														<div class="d-lg-flex justify-content-between">
+															<p class="mb-4">+5.2% vs last 7 days</p>
+															<div id="revenuechart-legend" class="revenuechart-legend">f</div>
+														</div>
+														<canvas id="revenue-for-last-month-chart"></canvas>
+													</div>
+													<div class="tab-pane fade" id="server-loading" role="tabpanel" aria-labelledby="server-loading-tab">
+														<div class="d-flex justify-content-between">
+															<p class="mb-4">+5.2% vs last 7 days</p>
+															<div id="serveLoading-legend" class="revenuechart-legend">f</div>
+														</div>
+														<canvas id="serveLoading"></canvas>
+													</div>
+													<div class="tab-pane fade" id="data-managed" role="tabpanel" aria-labelledby="data-managed-tab">
+														<div class="d-flex justify-content-between">
+															<p class="mb-4">+5.2% vs last 7 days</p>
+															<div id="dataManaged-legend" class="revenuechart-legend">f</div>
+														</div>
+														<canvas id="dataManaged"></canvas>
+													</div>
+													<div class="tab-pane fade" id="sales-by-traffic" role="tabpanel" aria-labelledby="sales-by-traffic-tab">
+														<div class="d-flex justify-content-between">
+															<p class="mb-4">+5.2% vs last 7 days</p>
+															<div id="salesTrafic-legend" class="revenuechart-legend">f</div>
+														</div>
+														<canvas id="salesTrafic"></canvas>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-4 flex-column d-flex stretch-card">
+							<div class="row flex-grow">
+								<div class="col-sm-12 grid-margin stretch-card">
+									<div class="card">
+										<div class="card-body">
+											<div class="row">
+												<div class="col-lg-8">
+													<h3 class="font-weight-bold text-dark">Canada,Ontario</h3>
+													<p class="text-dark">Monday 3.00 PM</p>
+													<div class="d-lg-flex align-items-baseline mb-3">
+														<h1 class="text-dark font-weight-bold">23<sup class="font-weight-light"><small>o</small><small class="font-weight-medium">c</small></sup></h1>
+														<p class="text-muted ms-3">Partly cloudy</p>
+													</div>
+												</div>
+												<div class="col-lg-4">
+													<div class="position-relative">
+														<img src="images/dashboard/live.png" class="w-100" alt="">
+														<div class="live-info badge badge-success">Live</div>
+													</div>
+												</div>
+											</div>
+											<div class="row">
+												<div class="col-sm-12 mt-4 mt-lg-0">
+													<div class="bg-primary text-white px-4 py-4 card">
+														<div class="row">
+															<div class="col-sm-6 pl-lg-5">
+																<h2>$1635</h2>
+																<p class="mb-0">Your Iincome</p>
+															</div>
+															<div class="col-sm-6 climate-info-border mt-lg-0 mt-2">
+																<h2>$2650</h2>
+																<p class="mb-0">Your Spending</p>
+															</div>
+														</div>
+													</div>
+												</div>
+											</div>
+											<div class="row pt-3 mt-md-1">
+												<div class="col">
+													<div class="d-flex purchase-detail-legend align-items-center">
+														<div id="circleProgress1" class="p-2"></div>
+														<div>
+															<p class="font-weight-medium text-dark text-small">Sessions</p>
+															<h3 class="font-weight-bold text-dark  mb-0">26.80%</h3>
+														</div>
+													</div>
+												</div>
+												<div class="col">
+													<div class="d-flex purchase-detail-legend align-items-center">
+														<div id="circleProgress2" class="p-2"></div>
+														<div>
+															<p class="font-weight-medium text-dark text-small">Users</p>
+															<h3 class="font-weight-bold text-dark  mb-0">56.80%</h3>
+														</div>
+													</div>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="col-sm-12 grid-margin stretch-card">
+									<div class="card">
+										<div class="card-body">
+											<div class="row">
+												<div class="col-sm-12">
+													<div class="d-flex align-items-center justify-content-between">
+														<h4 class="card-title mb-0">Visits Today</h4>
+														<div class="dropdown">
+															<a href="#" class="text-success btn btn-link  px-1"><i class="mdi mdi-refresh"></i></a>
+															<a href="#" class="text-success btn btn-link px-1 dropdown-toggle dropdown-arrow-none" data-bs-toggle="dropdown" id="profileDropdownvisittoday"><i class="mdi mdi-dots-horizontal"></i></a>
+															<div class="dropdown-menu dropdown-menu-right navbar-dropdown" aria-labelledby="profileDropdownvisittoday">
+																<a class="dropdown-item">
+																	<i class="mdi mdi-grease-pencil text-primary"></i>
+																	Edit
+																</a>
+																<a class="dropdown-item">
+																	<i class="mdi mdi-delete text-primary"></i>
+																	Delete
+																</a>
+															</div>
+														</div>
+													</div>
+													<p class="mt-1">Calculated in last 30 days</p>
+													<div class="d-lg-flex align-items-center justify-content-between">
+														<h1 class="font-weight-bold text-dark">4332</h1>
+														<div class="mb-3">
+															<button type="button" class="btn btn-outline-light text-dark font-weight-normal">Day</button>
+															<button type="button" class="btn btn-outline-light text-dark font-weight-normal">Month</button>
+														</div>
+													</div>
+													<canvas id="visitorsToday"></canvas>
+												</div>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-lg-2 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body pb-0">
+									<div class="d-flex align-items-center justify-content-between">
+										<h2 class="text-success font-weight-bold">18390</h2>
+										<i class="mdi mdi-account-outline mdi-18px text-dark"></i>
+									</div>
+								</div>
+								<canvas id="newClient"></canvas>
+								<div class="line-chart-row-title">MY NEW CLIENTS</div>
+							</div>
+						</div>
+						<div class="col-lg-2 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body pb-0">
+									<div class="d-flex align-items-center justify-content-between">
+										<h2 class="text-danger font-weight-bold">839</h2>
+										<i class="mdi mdi-refresh mdi-18px text-dark"></i>
+									</div>
+								</div>
+								<canvas id="allProducts"></canvas>
+								<div class="line-chart-row-title">All Products</div>
+							</div>
+						</div>
+						<div class="col-lg-2 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body pb-0">
+									<div class="d-flex align-items-center justify-content-between">
+										<h2 class="text-info font-weight-bold">244</h2>
+										<i class="mdi mdi-file-document-outline mdi-18px text-dark"></i>
+									</div>
+								</div>
+								<canvas id="invoices"></canvas>
+								<div class="line-chart-row-title">NEW INVOICES</div>
+							</div>
+						</div>
+						<div class="col-lg-2 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body pb-0">
+									<div class="d-flex align-items-center justify-content-between">
+										<h2 class="text-warning font-weight-bold">3259</h2>
+										<i class="mdi mdi-folder-outline mdi-18px text-dark"></i>
+									</div>
+								</div>
+								<canvas id="projects"></canvas>
+								<div class="line-chart-row-title">All PROJECTS</div>
+							</div>
+						</div>
+						<div class="col-lg-2 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body pb-0">
+									<div class="d-flex align-items-center justify-content-between">
+										<h2 class="text-secondary font-weight-bold">586</h2>
+										<i class="mdi mdi-cart-outline mdi-18px text-dark"></i>
+									</div>
+								</div>
+								<canvas id="orderRecieved"></canvas>
+								<div class="line-chart-row-title">Orders Received</div>
+							</div>
+						</div>
+						<div class="col-lg-2 grid-margin stretch-card">
+							<div class="card">
+								<div class="card-body pb-0">
+									<div class="d-flex align-items-center justify-content-between">
+										<h2 class="text-dark font-weight-bold">7826</h2>
+										<i class="mdi mdi-cash text-dark mdi-18px"></i>
+									</div>
+								</div>
+								<canvas id="transactions"></canvas>
+								<div class="line-chart-row-title">TRANSACTIONS</div>
+							</div>
+						</div>
+					</div>
+					<div class="row">
+						<div class="col-sm-6 grid-margin grid-margin-md-0 stretch-card">
+							<div class="card">
+								<div class="card-body">
+									<div class="d-flex align-items-center justify-content-between">
+										<h4 class="card-title">Support Tracker</h4>
+										<h4 class="text-success font-weight-bold">Tickets<span class="text-dark ms-3">163</span></h4>
+									</div>
+									<div id="support-tracker-legend" class="support-tracker-legend"></div>
+									<canvas id="supportTracker"></canvas>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-6 grid-margin grid-margin-md-0 stretch-card">
+							<div class="card">
+								<div class="card-body">
+									<div class="d-lg-flex align-items-center justify-content-between mb-4">
+										<h4 class="card-title">Product Orders</h4>
+										<p class="text-dark">+5.2% vs last 7 days</p>
+									</div>
+									<div class="product-order-wrap padding-reduced">
+										<div id="productorder-gage" class="gauge productorder-gage"></div>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+        </div>
+				<!-- content-wrapper ends -->
+				<!-- partial:partials/_footer.html -->
+				<footer class="footer">
+          <div class="footer-wrap">
+            <div class="d-sm-flex justify-content-center justify-content-sm-between">
+              <span class="text-muted text-center text-sm-left d-block d-sm-inline-block">Copyright &copy; <a href="index.html">Omnicell</a> 2021</span>
+              <span class="float-none float-sm-right d-block mt-1 mt-sm-0 text-center">Omnicell Dashboard</span>
+            </div>
+          </div>
+        </footer>
+				<!-- partial -->
+			</div>
+			<!-- main-panel ends -->
+		</div>
+		<!-- page-body-wrapper ends -->
+    </div>
+		<!-- container-scroller -->
+    <!-- base:js -->
+    <script src="vendors/base/vendor.bundle.base.js"></script>
+    <!-- endinject -->
+    <!-- Plugin js for this page-->
+    <script src="vendors/chart.js/Chart.min.js"></script>
+    <!-- End plugin js for this page-->
+    <script src="js/jquery.cookie.js" type="text/javascript"></script>
+    <!-- inject:js -->
+    <script src="js/omnicell-analytics-charts.js"></script>
+    <script src="js/omnicell-tooltips.js"></script>
+    <script src="js/template.js"></script>
+    <!-- endinject -->
+  </body>
+</html>

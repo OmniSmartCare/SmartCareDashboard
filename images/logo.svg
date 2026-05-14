@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="28" viewBox="0 0 130 28" role="img" aria-labelledby="omnicellLogoTitle">
+    <title id="omnicellLogoTitle">Omnicell</title>
+    <g fill="none" fill-rule="evenodd">
+        <circle cx="14" cy="14" r="11" fill="#0DDBB9"/>
+        <circle cx="14" cy="14" r="6" fill="#FFFFFF"/>
+        <text x="32" y="20" fill="#087966" font-family="Source Sans Pro, Arial, sans-serif" font-size="22" font-weight="700">Omnicell</text>
+    </g>
+</svg>
